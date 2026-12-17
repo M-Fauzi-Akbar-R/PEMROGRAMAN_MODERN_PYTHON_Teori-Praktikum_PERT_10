@@ -4,7 +4,9 @@
 
 **NPM:** 20241320022
 
-**Mata Kuliah:** Pemrograman Python — Program Studi Sistem Informasi
+**Program Studi:** Sistem Informasi
+
+**Mata Kuliah:** Pemrograman Modern (Python)
 
 **Materi:** Jawaban Latihan Soal Teori (Modul Bahan Ajar: File Processing dan Serialisasi Data untuk Data Operasional Sistem Informasi)
 
